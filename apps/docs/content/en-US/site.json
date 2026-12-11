@@ -1,0 +1,26 @@
+{
+  "title": "Praga Barbearia \u2014 Preview documentation",
+  "description": "T0 static Next.js proposal, published through GitHub Pages. Reference engineering: Porem homepage, with Praga content and UI/UX Pro Max palette and Inter typography.",
+  "sections": [
+    {
+      "title": "Scope and booking",
+      "text": "Content comes from the official Praga website, Instagram and BUK. Booking links open https://buk.pt/praga. No real data is collected by this preview. No Firebase backend is deployed."
+    },
+    {
+      "title": "Architecture",
+      "text": "CMS and configuration ports are resolved by ContentFactory through ConfigManager. Shift keys: infra.cms.provider=json; infra.config.provider=json (env adapter supported). JSON is validated with Zod. Theme and components live in separate workspace packages."
+    },
+    {
+      "title": "Content and media",
+      "text": "Eleven services/prices were observed in Andr\u00e9 Teixeira\u2019s official BUK group on 2026-12-11. Website staff differs from current booking; current BUK list prevails. Photos and five selected videos come from Praga sources. Instagram collection includes eight unique photographs and nine audiovisual videos; photographic target remains partial."
+    },
+    {
+      "title": "Reference and accessibility",
+      "text": "The reference owns section order, grids, crop ratios, header morph and paired marquees. Color/font tokens come from UI/UX Pro Max. Reduced motion disables transforms and marquees. Review pause, keyboard focus, native video controls and outbound booking are available."
+    },
+    {
+      "title": "Checks and limitations",
+      "text": "Build/export, direct responsive/functional checks, media review and Lighthouse comparison. Tests, lint, Storybook and coverage are disabled. WhatsApp catalog could not be read publicly; no complete import is claimed. Preview is noindex; the final domain/production release is separate."
+    }
+  ]
+}

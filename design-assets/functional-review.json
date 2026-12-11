@@ -1,0 +1,216 @@
+{
+  "videos": [
+    [
+      {
+        "title": "Visagismo · A análise",
+        "src": "/praga-barbearia/media/Df5a-9GBYc7-0.mp4",
+        "ready": 4,
+        "paused": false
+      },
+      {
+        "title": "Visagismo · A execução",
+        "src": null,
+        "ready": 0,
+        "paused": true
+      },
+      {
+        "title": "Visagismo · O resultado",
+        "src": null,
+        "ready": 0,
+        "paused": true
+      },
+      {
+        "title": "Na cadeira da Praga",
+        "src": null,
+        "ready": 0,
+        "paused": true
+      },
+      {
+        "title": "O futuro do ofício",
+        "src": null,
+        "ready": 0,
+        "paused": true
+      }
+    ],
+    [
+      {
+        "title": "Visagismo · A análise",
+        "src": null,
+        "ready": 0,
+        "paused": true
+      },
+      {
+        "title": "Visagismo · A execução",
+        "src": "/praga-barbearia/media/DgLchRlhQW9-0.mp4",
+        "ready": 4,
+        "paused": false
+      },
+      {
+        "title": "Visagismo · O resultado",
+        "src": null,
+        "ready": 0,
+        "paused": true
+      },
+      {
+        "title": "Na cadeira da Praga",
+        "src": null,
+        "ready": 0,
+        "paused": true
+      },
+      {
+        "title": "O futuro do ofício",
+        "src": null,
+        "ready": 0,
+        "paused": true
+      }
+    ],
+    [
+      {
+        "title": "Visagismo · A análise",
+        "src": null,
+        "ready": 0,
+        "paused": true
+      },
+      {
+        "title": "Visagismo · A execução",
+        "src": null,
+        "ready": 0,
+        "paused": true
+      },
+      {
+        "title": "Visagismo · O resultado",
+        "src": "/praga-barbearia/media/DggC9F_hg9W-0.mp4",
+        "ready": 4,
+        "paused": false
+      },
+      {
+        "title": "Na cadeira da Praga",
+        "src": null,
+        "ready": 0,
+        "paused": true
+      },
+      {
+        "title": "O futuro do ofício",
+        "src": null,
+        "ready": 0,
+        "paused": true
+      }
+    ],
+    [
+      {
+        "title": "Visagismo · A análise",
+        "src": null,
+        "ready": 0,
+        "paused": true
+      },
+      {
+        "title": "Visagismo · A execução",
+        "src": null,
+        "ready": 0,
+        "paused": true
+      },
+      {
+        "title": "Visagismo · O resultado",
+        "src": null,
+        "ready": 0,
+        "paused": true
+      },
+      {
+        "title": "Na cadeira da Praga",
+        "src": "/praga-barbearia/media/DKH2T7VIgMo-0.mp4",
+        "ready": 4,
+        "paused": false
+      },
+      {
+        "title": "O futuro do ofício",
+        "src": null,
+        "ready": 0,
+        "paused": true
+      }
+    ],
+    [
+      {
+        "title": "Visagismo · A análise",
+        "src": null,
+        "ready": 0,
+        "paused": true
+      },
+      {
+        "title": "Visagismo · A execução",
+        "src": null,
+        "ready": 0,
+        "paused": true
+      },
+      {
+        "title": "Visagismo · O resultado",
+        "src": null,
+        "ready": 0,
+        "paused": true
+      },
+      {
+        "title": "Na cadeira da Praga",
+        "src": null,
+        "ready": 0,
+        "paused": true
+      },
+      {
+        "title": "O futuro do ofício",
+        "src": "/praga-barbearia/media/DgPmK5tok7E-0.mp4",
+        "ready": 4,
+        "paused": false
+      }
+    ]
+  ],
+  "pages": [
+    {
+      "path": "/",
+      "status": 200
+    },
+    {
+      "path": "/servicos/",
+      "status": 200
+    },
+    {
+      "path": "/privacidade/",
+      "status": 200
+    },
+    {
+      "path": "/docs/",
+      "status": 200
+    },
+    {
+      "path": "/docs/changelog/",
+      "status": 200
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200
+    },
+    {
+      "path": "/robots.txt",
+      "status": 200
+    }
+  ],
+  "contacts": [],
+  "contactLinks": [
+    "https://buk.pt/praga",
+    "https://buk.pt/praga",
+    "tel:+351967213233",
+    "https://buk.pt/praga",
+    "https://buk.pt/praga",
+    "https://buk.pt/praga",
+    "https://buk.pt/praga",
+    "https://buk.pt/praga",
+    "https://buk.pt/praga",
+    "https://buk.pt/praga",
+    "https://buk.pt/praga",
+    "https://buk.pt/praga",
+    "tel:+351967213233",
+    "mailto:geral@pragabarbearia.com",
+    "https://buk.pt/praga",
+    "https://wa.me/351967213233",
+    "tel:+351967213233"
+  ],
+  "paused": "paused",
+  "reducedAnimations": []
+}

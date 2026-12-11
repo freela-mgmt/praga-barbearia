@@ -1,0 +1,109 @@
+{
+  "creationMode": "segment-catalog",
+  "artDirectionId": "porem-barbershop",
+  "segment": "barbearia",
+  "version": "v2",
+  "reference": "reference-engineering/blueprint.json",
+  "main_cta": "https://buk.pt/praga",
+  "sections": [
+    {
+      "id": "hero",
+      "component": "PragaSite/hero",
+      "decision": "adapt",
+      "order": 0,
+      "reference_owned": [
+        "layout",
+        "motion"
+      ],
+      "reason": "Business facts and true asset count replace reference content; preserve tree and visual function."
+    },
+    {
+      "id": "reviews",
+      "component": "PragaSite/reviews",
+      "decision": "adapt",
+      "order": 1,
+      "reference_owned": [
+        "layout",
+        "motion"
+      ],
+      "reason": "Business facts and true asset count replace reference content; preserve tree and visual function."
+    },
+    {
+      "id": "services",
+      "component": "PragaSite/services",
+      "decision": "adapt",
+      "order": 2,
+      "reference_owned": [
+        "layout",
+        "motion"
+      ],
+      "reason": "Business facts and true asset count replace reference content; preserve tree and visual function."
+    },
+    {
+      "id": "team",
+      "component": "PragaSite/team",
+      "decision": "adapt",
+      "order": 3,
+      "reference_owned": [
+        "layout",
+        "motion"
+      ],
+      "reason": "Business facts and true asset count replace reference content; preserve tree and visual function."
+    },
+    {
+      "id": "work",
+      "component": "PragaSite/work",
+      "decision": "adapt",
+      "order": 4,
+      "reference_owned": [
+        "layout",
+        "motion"
+      ],
+      "reason": "Business facts and true asset count replace reference content; preserve tree and visual function."
+    },
+    {
+      "id": "story",
+      "component": "PragaSite/story",
+      "decision": "adapt",
+      "order": 5,
+      "reference_owned": [
+        "layout",
+        "motion"
+      ],
+      "reason": "Business facts and true asset count replace reference content; preserve tree and visual function."
+    },
+    {
+      "id": "location",
+      "component": "PragaSite/location",
+      "decision": "adapt",
+      "order": 6,
+      "reference_owned": [
+        "layout",
+        "motion"
+      ],
+      "reason": "Business facts and true asset count replace reference content; preserve tree and visual function."
+    },
+    {
+      "id": "faq",
+      "component": "PragaSite/faq",
+      "decision": "adapt",
+      "order": 7,
+      "reference_owned": [
+        "layout",
+        "motion"
+      ],
+      "reason": "Business facts and true asset count replace reference content; preserve tree and visual function."
+    },
+    {
+      "id": "closing",
+      "component": "PragaSite/closing",
+      "decision": "adapt",
+      "order": 8,
+      "reference_owned": [
+        "layout",
+        "motion"
+      ],
+      "reason": "Business facts and true asset count replace reference content; preserve tree and visual function."
+    }
+  ]
+}

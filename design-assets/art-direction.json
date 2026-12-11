@@ -1,0 +1,79 @@
+{
+  "id": "porem-barbershop",
+  "library": "catalog/art-directions/porem-barbershop.json",
+  "library_sha256": "2fe6b32abedeff9f03b477388c3439e64b0cf249a6724adbbfc15286a45c06e4",
+  "source": "https://porembarbershop.nl/en",
+  "source_selection": "explicit user 2026-12-11",
+  "snapshot": {
+    "schema_version": 1,
+    "id": "porem-barbershop",
+    "name": "Porem Barbershop homepage",
+    "status": "ready",
+    "created_on": "2026-12-11",
+    "references": [
+      {
+        "type": "website",
+        "url": "https://porembarbershop.nl/en",
+        "evidence_path": "catalog/art-directions/references/porem-barbershop/engineering/evidence/desktop-hero-clean.png"
+      }
+    ],
+    "engineering": "catalog/art-directions/references/porem-barbershop/engineering/blueprint.json",
+    "observed_visuals": "Full-bleed shop hero with split booking panel; continuous photographic ground; rounded surface sections; two review rails, three-up services/portraits, asymmetric social mosaic, editorial story, map, FAQ and closing photograph.",
+    "art_direction_prompt": "Reproduce engineering hierarchy, proportions and states using new business content. UIUX owns colors/typography.",
+    "global_rules": [
+      "Follow blueprint and layout tree",
+      "Never publish original reference assets"
+    ],
+    "section_rules": {
+      "hero": {
+        "node": "n37",
+        "content": "One Braga shop; service choices map to real BUK booking."
+      },
+      "reviews": {
+        "node": "n210",
+        "content": "Only sourced Praga reviews; no copied endorsements."
+      },
+      "services": {
+        "node": "n725",
+        "content": "Praga services; verified prices from BUK where available."
+      },
+      "team": {
+        "node": "n770",
+        "content": "Seven official website staff portraits; count differs from Porem."
+      },
+      "work": {
+        "node": "n1153",
+        "content": "Praga Instagram photo/video originals."
+      },
+      "story": {
+        "node": "n1201",
+        "content": "André Teixeira history and public quote."
+      },
+      "location": {
+        "node": "n1234",
+        "content": "One Braga address, genuine map, not two Amsterdam locations."
+      },
+      "faq": {
+        "node": "n1404",
+        "content": "Answers from verified Praga sources; unknown policy omitted."
+      },
+      "closing": {
+        "node": "n1472",
+        "content": "Real BUK booking destination."
+      }
+    },
+    "default_section_rule": "Use measured subtree and record content exceptions.",
+    "media_requirements": "catalog/art-directions/references/porem-barbershop/engineering/media-slots.json",
+    "motion_evidence": "catalog/art-directions/references/porem-barbershop/engineering/motion-spec.json",
+    "review_criteria": [
+      "Matched section geometry",
+      "Matched responsive hierarchy",
+      "Matched motion states",
+      "Business-owned media only"
+    ]
+  },
+  "ownership": {
+    "layout_motion": "reference_owned",
+    "colors_typography": "uiux_owned"
+  }
+}

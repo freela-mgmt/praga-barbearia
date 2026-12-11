@@ -1,0 +1,424 @@
+{
+  "brand": {
+    "name": "Praga Barbearia",
+    "short": "praga",
+    "locale": "pt-PT",
+    "tagline": "A tua barbearia, em Braga.",
+    "phone": "+351967213233",
+    "phoneDisplay": "+351 967 213 233",
+    "email": "geral@pragabarbearia.com",
+    "address": "Rua Nova de Santa Cruz, 191",
+    "postal": "4710-409 Braga, Portugal",
+    "booking": "https://buk.pt/praga",
+    "maps": "https://www.google.com/maps?cid=9653113512521211746",
+    "instagram": "https://www.instagram.com/praga_barbearia/",
+    "facebook": "https://www.facebook.com/Praga.Barbearia/",
+    "whatsapp": "https://wa.me/351967213233"
+  },
+  "nav": [
+    {
+      "label": "Equipa",
+      "href": "#equipa"
+    },
+    {
+      "label": "Serviços",
+      "href": "#servicos"
+    },
+    {
+      "label": "Trabalhos",
+      "href": "#trabalhos"
+    },
+    {
+      "label": "Contactos",
+      "href": "#contactos"
+    },
+    {
+      "label": "A Praga",
+      "href": "#historia"
+    }
+  ],
+  "hero": {
+    "rating": "4,9",
+    "ratingDetail": "1197 avaliações no Google · 10/12/2026",
+    "title": "O teu estilo.\nA nossa arte.\nEm Braga.",
+    "description": "Cabelo, barba e visagismo. Uma equipa que cuida dos detalhes, na Rua Nova de Santa Cruz.",
+    "image": "/media/interior.webp",
+    "mobileImage": "/media/working.webp",
+    "facts": [
+      "Cabelo e barba",
+      "Visagismo",
+      "Agenda online"
+    ]
+  },
+  "proof": {
+    "eyebrow": "A COMUNIDADE PRAGA",
+    "title": "Quem se senta à nossa cadeira.",
+    "subtitle": "Recomendações públicas e factos dos nossos canais oficiais.",
+    "items": [
+      {
+        "text": "“Um atendimento personalizado e umas pessoas 5 estrelas... foram simpáticos e acolhedores, gostei. recomendo”",
+        "author": "Samuel Carvalho",
+        "label": "FACEBOOK · 04/01/2023",
+        "url": "https://www.facebook.com/Praga.Barbearia/reviews",
+        "quote": true
+      },
+      {
+        "text": "4,9 em 1197 avaliações. Um registo da comunidade no Google.",
+        "author": "Google Maps",
+        "label": "CONSULTADO · 10/12/2026",
+        "url": "https://www.google.com/maps?cid=9653113512521211746",
+        "quote": false
+      },
+      {
+        "text": "A Praga é recomendada por 100% das 79 avaliações visíveis na página.",
+        "author": "Facebook",
+        "label": "CONSULTADO · 11/12/2026",
+        "url": "https://www.facebook.com/Praga.Barbearia/reviews",
+        "quote": false
+      },
+      {
+        "text": "Cabelo e barba, com serviços e profissionais escolhidos na agenda oficial.",
+        "author": "A tua próxima visita",
+        "label": "BUK · AGENDA OFICIAL",
+        "url": "https://buk.pt/praga",
+        "quote": false
+      },
+      {
+        "text": "Uma história que começou com André Teixeira, aos 14 anos, entre cabelos e tesouras.",
+        "author": "A história da Praga",
+        "label": "SITE OFICIAL",
+        "url": "https://pragabarbearia.com/sobre/",
+        "quote": false
+      },
+      {
+        "text": "Uma sessão de visagismo, da análise ao resultado, em três capítulos.",
+        "author": "Por dentro do trabalho",
+        "label": "INSTAGRAM OFICIAL",
+        "url": "https://www.instagram.com/praga_barbearia/",
+        "quote": false
+      }
+    ]
+  },
+  "services": [
+    {
+      "id": "hair",
+      "title": "Cabelo",
+      "price": "22",
+      "description": "O corte, com atenção à forma e ao acabamento.",
+      "image": "/media/working.webp",
+      "alt": "Barbeiro da Praga a trabalhar o corte de um cliente",
+      "badge": "O TEU ESTILO",
+      "category": "Cabelo"
+    },
+    {
+      "id": "combo",
+      "title": "Cabelo + Barba",
+      "price": "30",
+      "description": "O cuidado completo de cabelo e barba, na mesma visita.",
+      "image": "/media/DgLchRlhQW9-0.webp",
+      "alt": "Trabalho de corte e acabamento numa sessão da Praga",
+      "badge": "CABELO E BARBA",
+      "category": "Cabelo e barba"
+    },
+    {
+      "id": "beard",
+      "title": "Barba",
+      "price": "15",
+      "description": "Contorno e acabamento para a tua barba.",
+      "image": "/media/DggC9F_hg9W-0.webp",
+      "alt": "Resultado de uma sessão de visagismo publicada pela Praga",
+      "badge": "ATENÇÃO AO DETALHE",
+      "category": "Barba"
+    }
+  ],
+  "allServices": [
+    {
+      "title": "Consultoria de Imagem e Visagismo",
+      "price": "90",
+      "description": "Inclui o valor do corte de cabelo e barba."
+    },
+    {
+      "title": "Cabelo só máquina",
+      "price": "12",
+      "description": ""
+    },
+    {
+      "title": "Barba",
+      "price": "15",
+      "description": ""
+    },
+    {
+      "title": "Pente 0 + Barba",
+      "price": "19,50",
+      "description": ""
+    },
+    {
+      "title": "Cabelo criança até 9 anos",
+      "price": "20",
+      "description": ""
+    },
+    {
+      "title": "Cabelo",
+      "price": "22",
+      "description": ""
+    },
+    {
+      "title": "Cabelo + Barba",
+      "price": "30",
+      "description": ""
+    },
+    {
+      "title": "Barbaterapia",
+      "price": "22,50",
+      "description": "Inclui corte de barba e serviço de barbaterapia."
+    },
+    {
+      "title": "Tratamento Capilar",
+      "price": "18",
+      "description": "Consoante a necessidade; consulta os detalhes na agenda."
+    },
+    {
+      "title": "Camuflagem Cabelo",
+      "price": "15",
+      "description": ""
+    },
+    {
+      "title": "Camuflagem barba",
+      "price": "10",
+      "description": ""
+    }
+  ],
+  "servicesHeading": {
+    "eyebrow": "FEITO À TUA MEDIDA",
+    "title": "O cuidado começa aqui."
+  },
+  "team": {
+    "eyebrow": "A NOSSA",
+    "title": "Equipa",
+    "subtitle": "Pessoas, técnica e atenção ao detalhe.",
+    "items": [
+      {
+        "name": "André Teixeira",
+        "role": "FUNDADOR · SENIOR BARBER",
+        "image": "/media/andre.webp",
+        "description": "O fundador da Praga. Começou a aprender o ofício aos 14 anos.",
+        "source": "https://pragabarbearia.com/a-nossa-equipa/"
+      },
+      {
+        "name": "Alexandre Pinheiro",
+        "role": "SENIOR BARBER",
+        "image": "/media/alexandre.webp",
+        "description": "Atenção aos detalhes e formação em barbearia moderna.",
+        "source": "https://pragabarbearia.com/a-nossa-equipa/"
+      },
+      {
+        "name": "Pedro Neves",
+        "role": "SENIOR BARBER",
+        "image": "/media/pedro.webp",
+        "description": "De uma família de barbeiros, encontrou no ofício a sua forma de criar.",
+        "source": "https://pragabarbearia.com/a-nossa-equipa/"
+      }
+    ]
+  },
+  "work": {
+    "eyebrow": "POR DENTRO DA",
+    "title": "Praga",
+    "subtitle": "@praga_barbearia · trabalhos e bastidores",
+    "videos": [
+      {
+        "id": "Df5a-9GBYc7-0",
+        "title": "Visagismo · A análise",
+        "caption": "O rosto, as proporções e o cabelo, antes do corte.",
+        "src": "/media/Df5a-9GBYc7-0.mp4",
+        "poster": "/media/Df5a-9GBYc7-0.webp",
+        "source": "https://www.instagram.com/p/Df5a-9GBYc7/"
+      },
+      {
+        "id": "DgLchRlhQW9-0",
+        "title": "Visagismo · A execução",
+        "caption": "Da análise à máquina, à tesoura e à navalha.",
+        "src": "/media/DgLchRlhQW9-0.mp4",
+        "poster": "/media/DgLchRlhQW9-0.webp",
+        "source": "https://www.instagram.com/p/DgLchRlhQW9/"
+      },
+      {
+        "id": "DggC9F_hg9W-0",
+        "title": "Visagismo · O resultado",
+        "caption": "A resposta de quem se volta a olhar ao espelho.",
+        "src": "/media/DggC9F_hg9W-0.mp4",
+        "poster": "/media/DggC9F_hg9W-0.webp",
+        "source": "https://www.instagram.com/p/DggC9F_hg9W/"
+      },
+      {
+        "id": "DKH2T7VIgMo-0",
+        "title": "Na cadeira da Praga",
+        "caption": "Um olhar sobre o trabalho e o ambiente da barbearia.",
+        "src": "/media/DKH2T7VIgMo-0.mp4",
+        "poster": "/media/DKH2T7VIgMo-0.webp",
+        "source": "https://www.instagram.com/p/DKH2T7VIgMo/"
+      },
+      {
+        "id": "DgPmK5tok7E-0",
+        "title": "O futuro do ofício",
+        "caption": "Um registo publicado nos canais da Praga.",
+        "src": "/media/DgPmK5tok7E-0.mp4",
+        "poster": "/media/DgPmK5tok7E-0.webp",
+        "source": "https://www.instagram.com/p/DgPmK5tok7E/"
+      }
+    ],
+    "photos": [
+      {
+        "src": "/media/working.webp",
+        "alt": "Corte de cabelo no espaço da Praga Barbearia",
+        "title": "O trabalho, nos detalhes."
+      },
+      {
+        "src": "/media/exterior.webp",
+        "alt": "Entrada da Praga Barbearia na Rua Nova de Santa Cruz",
+        "title": "A nossa casa, em Braga."
+      },
+      {
+        "src": "/media/interior.webp",
+        "alt": "Cadeiras e interior da Praga Barbearia",
+        "title": "Um lugar à tua espera."
+      }
+    ]
+  },
+  "story": {
+    "eyebrow": "A NOSSA HISTÓRIA",
+    "title": "De aprendiz\nà Praga.",
+    "paragraphs": [
+      "André Teixeira começou a varrer cabelos aos 14 anos. Entre o trabalho, a formação e a vontade de criar, encontrou na barbearia o seu lugar.",
+      "A Praga nasceu desse percurso. Um espaço em Braga onde a tradição da barbearia se cruza com novas técnicas e uma forma próxima de receber.",
+      "Do corte à barba, da consulta de imagem ao acabamento: o cuidado está nos pormenores e nas pessoas que se sentam à nossa cadeira."
+    ],
+    "quote": "“Acredito que através do cabelo conseguimos tocar na alma.”",
+    "attribution": "ANDRÉ TEIXEIRA · FUNDADOR",
+    "image": "/media/exterior.webp",
+    "milestones": [
+      {
+        "year": "2003",
+        "label": "O início no ofício"
+      },
+      {
+        "year": "Braga",
+        "label": "A casa da Praga"
+      },
+      {
+        "year": "Hoje",
+        "label": "A tua próxima visita"
+      }
+    ]
+  },
+  "location": {
+    "eyebrow": "ENCONTRA-NOS",
+    "title": "A Praga é aqui.",
+    "image": "/media/exterior.webp",
+    "note": "Para conhecer os horários disponíveis, consulta a agenda. Se não encontrares vaga, liga-nos."
+  },
+  "faq": [
+    {
+      "q": "Como posso marcar a minha visita?",
+      "a": "A marcação é feita na agenda oficial BUK. Escolhe o serviço, o profissional e o horário disponível. A confirmação acontece nessa plataforma."
+    },
+    {
+      "q": "Quanto custa um corte de cabelo?",
+      "a": "Na agenda consultada em 11 de dezembro de 2026, o serviço Cabelo com André Teixeira está publicado a 22 €. Cabelo + Barba está a 30 € e Barba a 15 €. Confirma os valores do teu profissional antes de marcar."
+    },
+    {
+      "q": "Onde fica a Praga Barbearia?",
+      "a": "Na Rua Nova de Santa Cruz, número 191, 4710-409 Braga, Portugal. Usa o mapa ou o botão de direções para preparar a visita."
+    },
+    {
+      "q": "Posso escolher o profissional?",
+      "a": "Sim. A agenda oficial apresenta os profissionais e permite consultar os serviços disponíveis para cada um."
+    },
+    {
+      "q": "A Praga faz visagismo?",
+      "a": "Sim. A Consultoria de Imagem e Visagismo está publicada na agenda de André Teixeira a 90 €, incluindo o valor do corte de cabelo e barba. Consulta os detalhes e a disponibilidade na BUK."
+    },
+    {
+      "q": "E se não encontrar um horário disponível?",
+      "a": "A indicação publicada pela Praga é ligar para o 967 213 233, para procurar o melhor agendamento."
+    }
+  ],
+  "closing": {
+    "title": "O próximo corte\npode ser o teu.",
+    "subtitle": "Encontra o teu horário na agenda da Praga.",
+    "image": "/media/interior.webp"
+  },
+  "footer": {
+    "word": "PRAGA",
+    "description": "Cabelo, barba e identidade. Na Rua Nova de Santa Cruz, em Braga.",
+    "locationTitle": "A NOSSA CASA",
+    "linksTitle": "EXPLORA",
+    "connectTitle": "FALA CONNOSCO",
+    "copyright": "© 2026 Praga Barbearia · Prévia independente de apresentação"
+  },
+  "ui": {
+    "skip": "Saltar para o conteúdo",
+    "menu": "Abrir menu",
+    "closeMenu": "Fechar menu",
+    "book": "Marcar agora",
+    "availability": "VER DISPONIBILIDADE",
+    "arrow": "Ver mais",
+    "priceNote": "Valores publicados para André Teixeira. Confirma serviços, profissionais e condições na agenda.",
+    "bookingNote": "Abre a agenda oficial BUK. O serviço e o horário são escolhidos e confirmados nessa plataforma.",
+    "callInstead": "Preferes ligar?",
+    "choose": "Escolhe a experiência",
+    "pick": "ESCOLHE O SERVIÇO",
+    "online": "MARCAÇÕES ONLINE",
+    "quick": "A tua próxima visita",
+    "hair": "Cabelo e barba",
+    "image": "Imagem e visagismo",
+    "shop": "Rua Nova de Santa Cruz, 191",
+    "shopHint": "A Praga, em Braga",
+    "imageHint": "Uma consulta à tua medida",
+    "pause": "Pausar movimento",
+    "resume": "Retomar movimento",
+    "viewServices": "Ver todos os serviços",
+    "viewTeam": "Conhecer toda a equipa na agenda",
+    "instagram": "Ver no Instagram",
+    "play": "Reproduzir vídeo",
+    "videoNote": "Vídeos publicados pela Praga. Toca para reproduzir, com som opcional.",
+    "directions": "COMO CHEGAR",
+    "call": "Ligar",
+    "email": "Enviar e-mail",
+    "whatsapp": "WhatsApp",
+    "faq": "Perguntas frequentes",
+    "faqSub": "Antes de te sentares na cadeira.",
+    "source": "Fonte",
+    "preview": "Prévia de apresentação independente · proposta de novo site",
+    "pauseVideos": "Pausar vídeos",
+    "privacy": "Privacidade",
+    "back": "Voltar à página inicial",
+    "allPrices": "Serviços e preços",
+    "currency": "€",
+    "consult": "Consultar na agenda",
+    "priceDate": "Consulta da agenda oficial em 11 de dezembro de 2026.",
+    "expand": "Saber mais",
+    "logoAlt": "Praga Barbearia",
+    "today": "Braga, Portugal",
+    "locationSub": "Encontra-nos na Rua Nova de Santa Cruz.",
+    "mapTitle": "Localização da Praga Barbearia em Braga",
+    "externalMap": "Abrir mapa interativo",
+    "language": "Idioma: Português",
+    "send": "Contactar",
+    "readMore": "Ler a história",
+    "bookingStat": "Agenda oficial BUK",
+    "instagramStat": "Trabalhos e bastidores",
+    "businessPhoto": "Fotografia da Praga Barbearia",
+    "socialSource": "Facebook · recomendação pública de 04/01/2023",
+    "goServices": "Conhecer serviços e preços",
+    "serviceIntro": "Cabelo, barba e cuidados de imagem. Valores consultados na agenda oficial da Praga para André Teixeira.",
+    "contactNote": "Chamadas para a rede móvel nacional.",
+    "policyHeading": "Sobre esta prévia",
+    "policyBody": "Esta é uma proposta independente de apresentação para a Praga Barbearia. Não recolhe dados de formulários e não utiliza analítica ou publicidade. As marcações e os contactos abrem canais externos oficiais, com políticas próprias. Fotografias e vídeos têm origem nos canais públicos da Praga.",
+    "teamCurrent": "André Teixeira, Alexandre Pinheiro, Pedro Neves, João Marcelo e Henrique Martins estão na agenda consultada. Escolhe o teu profissional na BUK.",
+    "swipe": "Desliza para explorar"
+  },
+  "meta": {
+    "title": "Praga Barbearia — Cabelo, Barba e Visagismo em Braga",
+    "description": "Conhece a Praga Barbearia, a equipa, os serviços e o trabalho. Marca cabelo, barba ou visagismo na agenda oficial BUK. Rua Nova de Santa Cruz, Braga."
+  }
+}

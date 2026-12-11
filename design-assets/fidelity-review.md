@@ -1,0 +1,17 @@
+# Fidelity comparison
+
+Reference:Porem /en, inspected at1440×1000,390×844 and900×1000. New site uses the same viewport sizes and section-relative scroll; palette and Inter are intentionally UIUX-owned. Raw layout trees and public-code timing evidence live in local reference-engineering/. Per-section screenshots include fixed-nav stitching artifacts; viewport captures and live interaction were used to verify header/skip-link positions. Skip link is offscreen until keyboard focus (checked y=-80).
+
+| Section/state | Reference target | Realized | Evidence pair | Result |
+|---|---|---|---|---|
+|hero|1280px centered split;560px booking panel, viewport height; mobile content anchored low|Desktop560px panel and measured gaps;844px mobile hero; real Praga experiences replace two shops|reference-engineering/evidence/desktop-hero-clean.png / desktop-hero.png; mobile-top.png / mobile-hero.png|documented_exception: one shop and verified price conditions|
+|reviews|Two full-width opposite rails,78/84s; max1152px|Same loop timings and width; actual sourced quotation plus labelled factual cards|reference-engineering/evidence/desktop-section-1.png / desktop-reviews.png|documented_exception: no invented testimonials|
+|services|max1024px, three4:5 cards;80vw mobile rail|Same card geometry and native snap; original Praga service media/prices|reference-engineering/evidence/desktop-section-2.png / desktop-services.png|matched geometry; content adapted|
+|team|max1152px, three desktop columns;9:14 mobile snap cards|Same portrait-grid/rail mechanics with three verified portraits and all current names in text|reference-engineering/evidence/desktop-section-3.png / desktop-team.png|documented_exception: real team/portrait count|
+|work|8 desktop slots:2×2 feature, two side cells,3-cell row,wide+single final row;6mobile cells|Same asymmetric grid; five videos and three photos,6mobile cells|reference-engineering/evidence/desktop-section-4.png / desktop-work.png; mobile-full.png / mobile-work.png|documented_exception: user-initiated true video controls|
+|story|max1152px, two equal columns with80px desktop gap; stacked mobile|Photo/story columns, mobile compact narrative and milestones; true founder quote|reference-engineering/evidence/desktop-section-5.png / desktop-story.png|documented_exception: different founder history/text length|
+|location|1024px map,2200:1240 desktop and3:4mobile, location contacts|Same map aspect ratios; real Google map and one location contact panel|reference-engineering/evidence/desktop-section-6.png / desktop-location.png|documented_exception: one Braga location vs two Amsterdam branches|
+|faq|max768px, expanding rows, center heading|Same narrow accordion and focus/keyboard action, verified answers|reference-engineering/evidence/desktop-section-7.png / desktop-faq.png|matched structure; disclosure instant|
+|closing/footer|1152px photo CTA; rounded footer, oversized background word|Actual interior CTA, footer grid/word; official contacts, independent preview notice|reference-engineering/evidence/desktop-section-8.png / desktop-closing.png|documented_exception: no tracking cookie dialog; static footer columns|
+
+Temporal evidence: original evidence/recordings plus scroll-states.json and resource-14.js, new review-recordings plus browser/functional review JSON. Exact reproduction is not claimed for static footer columns and omitted menu-item stagger. Core section order, responsive media grids, reveal, review loops and scroll header remain. No made-up similarity score.
