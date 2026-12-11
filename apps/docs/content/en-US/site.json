@@ -20,7 +20,7 @@
     },
     {
       "title": "Checks and limitations",
-      "text": "Build/export, direct responsive/functional checks, media review and Lighthouse comparison. Tests, lint, Storybook and coverage are disabled. WhatsApp catalog could not be read publicly; no complete import is claimed. Preview is noindex; the final domain/production release is separate."
+      "text": "Build/export, direct responsive/functional checks, media review and Lighthouse comparison. Tests, lint, Storybook and coverage are disabled. WhatsApp catalog could not be read publicly; no complete import is claimed. Preview is noindex; the final domain/production release is separate. Explicit base-path-safe icon metadata prevents a root favicon404 on Pages."
     }
   ]
 }
